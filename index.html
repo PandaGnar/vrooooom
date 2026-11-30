@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV Engine Sound</title>
+<link rel="icon" href="data:,">
+<style>
+  body { font: 18px/1.4 system-ui, sans-serif; background: #111; color: #eee; margin: 0 auto; padding: 20px; max-width: 520px; }
+  h1 { font-size: 22px; }
+  button, select { font: inherit; padding: 14px; width: 100%; margin: 6px 0; border-radius: 10px; border: 0; }
+  button { background: #e8502e; color: #fff; font-weight: 600; }
+  button:disabled { opacity: .4; }
+  #calibrate { background: #333; }
+  label { display: block; margin: 14px 0 4px; }
+  input[type=range] { width: 100%; }
+  #status { font-variant-numeric: tabular-nums; font-size: 20px; margin: 16px 0; }
+  small, .msg { color: #aaa; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>EV Engine Sound</h1>
+<p class="msg">Mount your phone, pair it with the car over Bluetooth, and press Start before you drive. Keep the volume low enough to hear sirens.</p>
+<select id="car"></select>
+<button id="start">Start</button>
+<div id="status">Not started</div>
+
+<label>Bluetooth delay: <span id="delayVal">–</span></label>
+<input id="delay" type="range" min="0" max="1000" step="5" value="200">
+<button id="calibrate" disabled>Calibrate delay (parked, cabin quiet)</button>
+<div id="calMsg" class="msg"></div>
+
+<label><input id="demo" type="checkbox"> Demo drive (test without moving)</label>
+
+<label>Use your own recordings <small>(files named like on_3000.wav, off_6000.wav)</small></label>
+<input id="files" type="file" accept="audio/*" multiple>
+<div id="fileMsg" class="msg"></div>
+
+<p><small>Engine synthesis: <a href="https://github.com/YigitSalihEmecen/Engine_Sim" style="color:#aaa">Engine_Sim</a> (MIT).</small></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>
