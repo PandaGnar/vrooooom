@@ -4,7 +4,7 @@ Engine sound for any EV with Bluetooth audio. Your phone works out the car's spe
 acceleration from GPS and its motion sensors, simulates an engine and gearbox to match, and
 plays it through the car over Bluetooth.
 
-**Try it: [vrooooom.chenjefferson.com](https://vrooooom.chenjefferson.com)** (open on your phone).
+**Try it: [vrooooom.chenjefferson.com](https://vrooooom.chenjefferson.com)** (open on your phone). Also at [pandagnar.github.io/vrooooom](https://pandagnar.github.io/vrooooom/).
 
 1. Open the page on your phone (HTTPS, e.g. GitHub Pages) and pair the phone with the car.
 2. Pick an engine and press **Start**. Allow location and motion.
